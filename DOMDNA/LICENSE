@@ -1,0 +1,118 @@
+# DOMDNA Proprietary License
+
+Copyright (c) 2026 Travis Lee Gordon. All rights reserved.
+
+## 1. Ownership
+
+The DOMDNA software, source code, compiled code, architecture, documentation, design, branding, trademarks, artwork, interfaces, algorithms, and associated materials (collectively, the "Software") are the exclusive intellectual property of the copyright holder unless otherwise expressly stated.
+
+## 2. Grant of Rights
+
+No rights are granted under this license except those expressly stated herein.
+
+The Software may be viewed, downloaded, copied, or modified for personal evaluation, development, testing, or educational purposes only, provided that such use does not violate any other provision of this license.
+
+## 3. Commercial Use
+
+Commercial use of the Software is prohibited without prior written authorization from the copyright holder.
+
+Commercial use includes, but is not limited to:
+
+* Selling the Software or modified versions of the Software.
+* Offering the Software as a paid service.
+* Incorporating the Software into a commercial product.
+* Using the Software to provide commercial services.
+* Using the Software to develop or operate a competing product or service.
+* Redistributing the Software as part of a commercial package or offering.
+
+## 4. Redistribution
+
+Redistribution of the Software, whether in source or compiled form, is prohibited without prior written permission.
+
+This prohibition includes:
+
+* Republishing the repository.
+* Mirroring the repository.
+* Distributing modified versions.
+* Packaging the Software with another product.
+* Distributing compiled extension builds.
+* Distributing downloadable archives containing substantial portions of the Software.
+
+## 5. Modification
+
+Modification of the Software for private development, evaluation, experimentation, and educational purposes is permitted.
+
+Modified versions may not be publicly distributed, commercially deployed, or used to create a competing product without prior written permission.
+
+## 6. Derivative Works
+
+No derivative work based substantially on the Software may be distributed or commercially exploited without prior written authorization.
+
+This includes derivative:
+
+* applications
+* browser extensions
+* libraries
+* APIs
+* services
+* SaaS products
+* plugins
+* developer tools
+* automated systems
+* interface-analysis systems
+* webpage reconstruction systems
+
+## 7. Branding and Trademarks
+
+The name "DOMDNA", associated logos, visual identity, product names, slogans, and other branding elements are not licensed under this agreement.
+
+Nothing in this license grants permission to use DOMDNA branding in connection with another product or service.
+
+## 8. Third-Party Components
+
+Some portions of the Software may incorporate third-party libraries, dependencies, assets, or other materials that are licensed separately.
+
+Those components remain subject to their respective licenses.
+
+Nothing in this license overrides the license of an independently licensed third-party component.
+
+## 9. No Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, OR ACCURACY.
+
+THE COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OF THE SOFTWARE.
+
+## 10. No Authorization for Unauthorized Use
+
+This license does not authorize the use of the Software to:
+
+* bypass authentication;
+* circumvent access controls;
+* obtain unauthorized access to systems or data;
+* defeat DRM or technical protection mechanisms;
+* access private information without authorization;
+* violate applicable law;
+* infringe intellectual-property rights;
+* facilitate malicious activity.
+
+Users are solely responsible for ensuring that their use of the Software complies with applicable laws, regulations, contractual obligations, and third-party rights.
+
+## 11. Reservation of Rights
+
+All rights not expressly granted under this license are reserved by the copyright holder.
+
+## 12. Permission Requests
+
+Requests for commercial use, redistribution, licensing, partnership, integration, or other uses not expressly permitted by this license must be obtained in writing from the copyright holder before such use occurs.
+
+## 13. Termination
+
+Any rights granted under this license automatically terminate upon violation of its terms.
+
+Upon termination, the recipient must cease all use, distribution, and commercial exploitation of the Software and destroy copies that are not otherwise lawfully retained.
+
+---
+
+Copyright (c) 2026 Travis Lee Gordon.
+
+All rights reserved.
